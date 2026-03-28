@@ -53,7 +53,7 @@ requests==2.32.3
 rsa==4.9
 scikit-image==0.24.0
 scipy==1.14.1
-setuptools==75.5.0
+setuptools==78.1.1
 shapely==2.0.6
 sympy==1.13.1
 tifffile==2024.9.20
